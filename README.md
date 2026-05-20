@@ -19,9 +19,17 @@ An open-source, IoT-enabled smart mailbox notifier powered by ESP32-S3 and Supab
 
 > **WARNING:** This project targets the ESP32-S3 N16R8 variant. Do not use GPIOs 26-37 as they are strictly reserved for Octal Flash and PSRAM.
 
+### Supabase Setup
+1. Create a free account at [Supabase.com](https://supabase.com/) and create a new project.
+2. Go to the **SQL Editor** on the left sidebar.
+3. Open `backend/supabase/schema.sql` from this repository, paste the contents into the SQL Editor, and click **Run** to build the `messages` table and enable WebSockets.
+4. Open `backend/supabase/storage_policies.sql`, paste it into the editor, and click **Run** to create the `heartsync_assets` image bucket.
+5. Go to **Project Settings -> API** in Supabase.
+6. Copy your `Project URL` and `anon public` API key.
+
 ### Firmware Setup
 1. Install PlatformIO.
-2. Copy `.env.example` to `private/credentials.env` and populate your Wi-Fi & Supabase credentials.
+2. Copy `.env.example` to `private/credentials.env` and populate your Wi-Fi credentials along with the Supabase URL and API Key you just copied.
 3. Build and upload using PlatformIO.
 
 ## Project Architecture

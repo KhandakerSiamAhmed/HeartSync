@@ -14,11 +14,11 @@
 - [x] Implement `rotary_encoder.cpp` (Navigation: Forward, Backward, Enter)
 
 ## Phase 3: Supabase Backend
-- [ ] Setup Supabase Project
-- [ ] Define `messages` SQL table schema
-- [ ] Configure Storage bucket and policies
+- [x] Setup Supabase Project
+- [x] Define `messages` SQL table schema
+- [x] Configure Storage bucket and policies
 
 ## Phase 4: Companion App
-- [ ] Image picking and cropping (1:1 / 3:4)
-- [ ] Downscale image to 240x240, compress < 40KB
-- [ ] Upload to Supabase and insert row into `messages`
+- [x] Image picking and cropping (1:1 / 3:4)
+- [x] Canvas downscaling (240x240) and compression (<40KB)
+- [x] Upload to bucket and push row to DB`messages`

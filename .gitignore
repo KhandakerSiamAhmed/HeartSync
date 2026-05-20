@@ -16,6 +16,7 @@ firmware/.pio/
 # Private folder
 private/*
 !private/.gitkeep
+firmware/include/secrets.h
 
 # macOS
 .DS_Store
