@@ -1,0 +1,21 @@
+# Prerequisites
+.pio
+.vscode/
+node_modules/
+
+# Build outputs
+build/
+firmware/.pio/
+
+# Environment files
+*.env
+.env
+.env.*
+!**/.env.example
+
+# Private folder
+private/*
+!private/.gitkeep
+
+# macOS
+.DS_Store
